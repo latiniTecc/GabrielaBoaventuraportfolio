@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+
+    <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PROJETO GABRIELA BAO AVENTURA</title>
+
+<!--1 imagem-->
+ 
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:100vh;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074028~2.jpg">
+
+</div>
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074028~3.jpg">
+
+</div>
+
+
+
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074028~4.jpg">
+</div>
+
+
+
+
+
+
+
+
+
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074056~2.jpg">
+
+</div>
+
+
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074056~3.jpg">
+
+</div>
+
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074056~4.jpg">
+
+</div>
+
+
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/Screenshot_20260508-074114~2.jpg">
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+   
+.fundo{
+ background: linear-gradient(135deg,  #fffbde 0%,
+    #fefefe 40%,
+    #faeab5 100%);
+}
+  
+   /* CONTAINER PRINCIPAL */
+    .planos{
+     
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      gap:40px;
+      flex-wrap:wrap;
+      padding:40px;
+    }
+
+    /* RESET SOMENTE DENTRO DOS PLANOS */
+    .planos *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .planos .card{
+      width:280px;
+      border:2px solid #d77d62;
+      border-radius:30px;
+      padding:25px 25px 35px;
+      background:rgba(255,255,255,0.15);
+      backdrop-filter: blur(3px);
+      position:relative;
+      transition:0.3s;
+    }
+
+    .planos .card:hover{
+      transform:translateY(-8px);
+    }
+
+    .planos .top-button{
+      width:180px;
+      height:55px;
+      border:none;
+      border-radius:40px;
+      color:white;
+      font-size:28px;
+      font-weight:bold;
+      cursor:pointer;
+      display:block;
+      margin:0 auto 25px;
+      transition:0.3s;
+    }
+
+    .planos .top-button:hover{
+      opacity:0.9;
+      transform:scale(1.03);
+    }
+
+    .planos .base{
+      background:#efb293;
+    }
+
+    .planos .destaque{
+      background:#ef7d53;
+    }
+
+    .planos .completo{
+      background:#a33766;
+    }
+
+    .planos .price{
+      text-align:center;
+      color:#9b355f;
+      font-size:42px;
+      font-weight:bold;
+      margin-bottom:20px;
+    }
+
+    .planos .price span{
+      font-size:24px;
+      vertical-align:top;
+    }
+
+    .planos hr{
+      border:none;
+      height:1px;
+      background:#c98787;
+      margin-bottom:20px;
+    }
+
+    .planos ul{
+      list-style:none;
+    }
+
+    .planos ul li{
+      margin-bottom:14px;
+      color:#7b4a59;
+      font-size:20px;
+      display:flex;
+      align-items:flex-start;
+      gap:10px;
+    }
+
+    .planos ul li::before{
+      content:"✅";
+      font-size:18px;
+    }
+
+    @media(max-width:950px){
+      .planos{
+        flex-direction:column;
+      }
+    }
+
+  </style>
+
+
+</head>
+<body class="fundo">
+
+<body>
+
+  <div class="planos">
+
+    <!-- BASE -->
+    <div class="card">
+
+      <button class="top-button base"
+        onclick="window.location.href='HTTPS://wa.me/5511945460304?text=Olá+gostei+do+plano+base+e+queria+saber+mais+informações+sobre+o+plano'">
+        Base
+      </button>
+
+      <div class="price">
+        <span>R$</span>79<span>.00</span>
+      </div>
+
+      <hr>
+
+      <ul>
+        <li>Desenvolvimento do logotipo principal</li>
+        <li>Paleta de cores</li>
+        <li>Tipografia</li>
+        <li>Organização dos arquivos finais</li>
+      </ul>
+
+    </div>
+
+
+    <!-- DESTAQUE -->
+    <div class="card">
+
+      <button class="top-button destaque"
+        onclick="window.location.href='HTTPS://wa.me/5511945460304?text=Olá+gostei+do+plano+destaque+e+queria+saber+mais+informações+sobre+o+plano'">
+        Destaque
+      </button>
+
+      <div class="price">
+        <span>R$</span>119<span>.00</span>
+      </div>
+
+      <hr>
+
+      <ul>
+        <li>Logotipo principal</li>
+        <li>Variações do logotipo</li>
+        <li>Marca d’água</li>
+        <li>Paleta de cores</li>
+        <li>Cartão de visita frente e verso</li>
+        <li>Tipografia</li>
+        <li>Organização dos arquivos finais</li>
+      </ul>
+
+    </div>
+
+
+    <!-- COMPLETO -->
+    <div class="card">
+
+      <button class="top-button completo"
+        onclick="window.location.href=('HTTPS://wa.me/5511945460304?text=Olá+gostei+do+plano+completo+e+queria+saber+mais+informações+sobre+o+plano')">
+        Completo
+      </button>
+
+      <div class="price">
+        <span>R$</span>159<span>.00</span>
+      </div>
+
+      <hr>
+
+      <ul>
+        <li>Logotipo principal</li>
+        <li>Variações do logotipo</li>
+        <li>Marca d’água</li>
+        <li>Paleta de cores</li>
+        <li>Cartão de visita frente e verso</li>
+        <li>Tipografia</li>
+        <li>Papel timbrado</li>
+        <li>1 material complementar para Instagram</li>
+        <li>Pattern / estampa</li>
+        <li>Assinatura de e-mail</li>
+        <li>Organização dos arquivos finais</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+<div>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+img{
+width:100%;
+height:auto;
+object-fit:cover;
+display:block;
+opacity:0;
+animation:aparecer 1s ease 1s forwards;
+}
+@keyframes aparecer {
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+
+<img src="IMAGENS/ChatGPT Image 10 de mai. de 2026, 16_35_59.png">
+
+</div>
+
+
+
+
+
+
+
+</body>
+</html>
+```
